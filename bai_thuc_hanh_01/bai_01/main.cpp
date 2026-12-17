@@ -64,10 +64,12 @@ class bai_xe{
 bai_xe::bai_xe() {
 	ma_bai = 0;
 	kich_thuoc=0;
+	co1 = co2 = co3 = false;
 }
 bai_xe::bai_xe(int ma, char kt){
 	ma_bai=ma;
 	kich_thuoc=kt;
+	co1 = co2 = co3 = false;
 } 
 int bai_xe::lay_ma() const{
 	return ma_bai;
