@@ -128,13 +128,12 @@ bool bai_xe::co_loai(string loai, int& dem, double& tong) const {
 
 class SystemInterface {
 private:
-    bai_xe bai1, bai2, bai3;   // sau này dùng mảng
+    bai_xe bai1, bai2, bai3;
     bool co1, co2, co3;
 
 public:
     SystemInterface();
-    void runMenu();// cho phép ng dung chọn 1, 2, 3, 4, ...
-    //1 tạo bãi, 2 thêm xe, 3 xoá bãi, 4 lấy xe ra (xoá xe), 5 hiển thi, ...
+    void runMenu();
 };
 SystemInterface::SystemInterface() : co1(false), co2(false), co3(false) {}
 
